@@ -1,0 +1,37 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "heltec-mesh-solar-inkhud",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-solar-inkhud-2.8.3.c654cd3.elf",
+      "md5": "3bc1b20373fbe7b4126af796ff773a6e",
+      "bytes": 1176744
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-inkhud-2.8.3.c654cd3.hex",
+      "md5": "b836c44bd3b859d1b52d9ab03ebc1468",
+      "bytes": 2037356
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-inkhud-2.8.3.c654cd3.uf2",
+      "md5": "6854ef9a514ba524ba13b480c372bfb3",
+      "bytes": 1448960
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-inkhud-2.8.3.c654cd3-ota.zip",
+      "md5": "bd44ce59e1ccb0b354a4573b7ed6124e",
+      "bytes": 725341
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 94616,
+  "flash_bytes": 724304,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "heltec-mesh-solar-inkhud",
+  "activelySupported": false
+}

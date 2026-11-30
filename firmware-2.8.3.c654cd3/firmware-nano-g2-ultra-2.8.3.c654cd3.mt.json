@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "nano-g2-ultra",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-nano-g2-ultra-2.8.3.c654cd3.elf",
+      "md5": "42af82efbe1a4923abba3ce9821c78c2",
+      "bytes": 1204300
+    },
+    {
+      "name": "firmware-nano-g2-ultra-2.8.3.c654cd3.hex",
+      "md5": "e748a43e4760ab67180d33e07a054f31",
+      "bytes": 2086271
+    },
+    {
+      "name": "firmware-nano-g2-ultra-2.8.3.c654cd3.uf2",
+      "md5": "9240eb717120c6406b074f8a19a1889a",
+      "bytes": 1483776
+    },
+    {
+      "name": "firmware-nano-g2-ultra-2.8.3.c654cd3-ota.zip",
+      "md5": "722191c161bc49feedd7ca221094f992",
+      "bytes": 742667
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97000,
+  "flash_bytes": 741696,
+  "hwModel": 18,
+  "hwModelSlug": "NANO_G2_ULTRA",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Nano G2 Ultra",
+  "supportLevel": 2,
+  "images": [
+    "nano-g2-ultra.svg"
+  ],
+  "tags": [
+    "B&Q"
+  ],
+  "requiresDfu": true
+}

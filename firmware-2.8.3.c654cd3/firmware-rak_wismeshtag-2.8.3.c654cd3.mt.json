@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "rak_wismeshtag",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak_wismeshtag-2.8.3.c654cd3.elf",
+      "md5": "ce7c4316eb83a9dad4c5c9ebcd008570",
+      "bytes": 949956
+    },
+    {
+      "name": "firmware-rak_wismeshtag-2.8.3.c654cd3.hex",
+      "md5": "533a2ae090d383511566fab14fb04a7b",
+      "bytes": 1624537
+    },
+    {
+      "name": "firmware-rak_wismeshtag-2.8.3.c654cd3.uf2",
+      "md5": "8db9bbe2c91da981571da3f8b8745bc3",
+      "bytes": 1155072
+    },
+    {
+      "name": "firmware-rak_wismeshtag-2.8.3.c654cd3-ota.zip",
+      "md5": "c544824717dae7ef0cbfa60c3f61b7e9",
+      "bytes": 578513
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 86560,
+  "flash_bytes": 577536,
+  "hwModel": 105,
+  "hwModelSlug": "WISMESH_TAG",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Tag",
+  "supportLevel": 1,
+  "images": [
+    "rak_wismesh_tag.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

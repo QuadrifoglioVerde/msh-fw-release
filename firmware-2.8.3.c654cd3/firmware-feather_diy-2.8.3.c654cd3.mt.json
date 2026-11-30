@@ -1,0 +1,37 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "feather_diy",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-feather_diy-2.8.3.c654cd3.elf",
+      "md5": "d23bd8aee701091155efc1083f2db9b3",
+      "bytes": 1204280
+    },
+    {
+      "name": "firmware-feather_diy-2.8.3.c654cd3.hex",
+      "md5": "0dd2fc1e13e777300cc6cb8e55664ca0",
+      "bytes": 2082896
+    },
+    {
+      "name": "firmware-feather_diy-2.8.3.c654cd3.uf2",
+      "md5": "a5296922fcad99bcd9328afec333fe9e",
+      "bytes": 1481216
+    },
+    {
+      "name": "firmware-feather_diy-2.8.3.c654cd3-ota.zip",
+      "md5": "c77359c45179c7e36439de728fdd77e1",
+      "bytes": 741455
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97008,
+  "flash_bytes": 740496,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "feather_diy",
+  "activelySupported": false
+}

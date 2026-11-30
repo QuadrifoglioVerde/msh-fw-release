@@ -1,0 +1,105 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "m5stack_solar_node",
+  "mcu": "esp32s3",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-m5stack_solar_node-2.8.3.c654cd3.elf",
+      "md5": "647d502d133500a96dd6b7be7a85bc6c",
+      "bytes": 48888260
+    },
+    {
+      "name": "firmware-m5stack_solar_node-2.8.3.c654cd3.bin",
+      "md5": "780b45239ed0ce114fd7057ecdf708e7",
+      "bytes": 2326592,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-m5stack_solar_node-2.8.3.c654cd3.factory.bin",
+      "md5": "5c40cfd7885b751f6a71e3824af4851b",
+      "bytes": 2392128
+    },
+    {
+      "name": "littlefs-m5stack_solar_node-2.8.3.c654cd3.bin",
+      "md5": "b1c41017995e5e8fe8dfbf6abb878aac",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 99756,
+  "flash_bytes": 2351411,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 154,
+  "hwModelSlug": "M5STACK_SOLAR_NODE",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "M5Stack SolarNode",
+  "supportLevel": 1,
+  "images": [
+    "m5stack_solar_node.svg"
+  ],
+  "tags": [
+    "M5Stack"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}

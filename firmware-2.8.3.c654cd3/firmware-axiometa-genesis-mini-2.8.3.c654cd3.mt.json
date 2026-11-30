@@ -1,0 +1,91 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "axiometa-genesis-mini",
+  "mcu": "esp32s3",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-axiometa-genesis-mini-2.8.3.c654cd3.elf",
+      "md5": "69ffbdbc7e651cc6439e9821da6e84c2",
+      "bytes": 50977564
+    },
+    {
+      "name": "firmware-axiometa-genesis-mini-2.8.3.c654cd3.bin",
+      "md5": "41020337d3d535539569b4a71064720a",
+      "bytes": 2358112,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-axiometa-genesis-mini-2.8.3.c654cd3.factory.bin",
+      "md5": "b73a211161c813a5186f3fe04109b770",
+      "bytes": 2423648
+    },
+    {
+      "name": "littlefs-axiometa-genesis-mini-2.8.3.c654cd3.bin",
+      "md5": "0b7f93ebb9969d19533d1302334ec48d",
+      "bytes": 786432,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 99352,
+  "flash_bytes": 2382935,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x290000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x2A0000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x340000",
+      "size": "0x0C0000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 148,
+  "hwModelSlug": "AXIOMETA_GENESIS_MINI",
+  "architecture": "esp32-s3",
+  "activelySupported": false,
+  "displayName": "Axiometa Genesis Mini",
+  "supportLevel": 1,
+  "partitionScheme": "4MB",
+  "url": "https://www.axiometa.io/products/axiometa-genesis-mini"
+}

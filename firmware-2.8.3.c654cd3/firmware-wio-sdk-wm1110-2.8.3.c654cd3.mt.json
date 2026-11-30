@@ -1,0 +1,42 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "wio-sdk-wm1110",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.3.c654cd3.elf",
+      "md5": "a292e21f258a4ac75e7fef05c1bbc718",
+      "bytes": 1180084
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.3.c654cd3.hex",
+      "md5": "cab918b06b963829bac074efb2e9e73d",
+      "bytes": 2041901
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.3.c654cd3.merged.hex",
+      "md5": "adb9867749e61434361aed5672a2209d",
+      "bytes": 2479375
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.3.c654cd3.uf2",
+      "md5": "88c046d04a68de8821040687f735b93b",
+      "bytes": 1763328
+    },
+    {
+      "name": "firmware-wio-sdk-wm1110-2.8.3.c654cd3-ota.zip",
+      "md5": "a87b309ca2dc7a95c084a08ff2dbab3f",
+      "bytes": 726896
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 94792,
+  "flash_bytes": 725920,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "wio-sdk-wm1110",
+  "activelySupported": false
+}

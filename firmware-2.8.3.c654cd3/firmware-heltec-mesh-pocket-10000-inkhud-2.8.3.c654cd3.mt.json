@@ -1,0 +1,41 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "heltec-mesh-pocket-10000-inkhud",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-pocket-10000-inkhud-2.8.3.c654cd3.elf",
+      "md5": "bf8f86d0db41cf576b4c0aa64620c359",
+      "bytes": 1128628
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-10000-inkhud-2.8.3.c654cd3.hex",
+      "md5": "5e7bfb6da3e64bbe20209183868501d1",
+      "bytes": 1945404
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-10000-inkhud-2.8.3.c654cd3.uf2",
+      "md5": "55722181edf50d5a52aad6557e845d05",
+      "bytes": 1383424
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-10000-inkhud-2.8.3.c654cd3-ota.zip",
+      "md5": "5f214923887da62b5709a5e9c20d2736",
+      "bytes": 692695
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 85720,
+  "flash_bytes": 691616,
+  "hwModel": 94,
+  "hwModelSlug": "HELTEC_MESH_POCKET",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Heltec Mesh Pocket",
+  "key": "heltec_mesh_pocket",
+  "variant": "10000mAh InkHUD",
+  "requiresDfu": true
+}

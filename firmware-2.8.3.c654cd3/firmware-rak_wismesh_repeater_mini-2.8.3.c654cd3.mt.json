@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "rak_wismesh_repeater_mini",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak_wismesh_repeater_mini-2.8.3.c654cd3.elf",
+      "md5": "e04049e1f0f23d168602ede1e0213862",
+      "bytes": 1216868
+    },
+    {
+      "name": "firmware-rak_wismesh_repeater_mini-2.8.3.c654cd3.hex",
+      "md5": "fd6f497d5e55ad5986f285f669d48562",
+      "bytes": 2106460
+    },
+    {
+      "name": "firmware-rak_wismesh_repeater_mini-2.8.3.c654cd3.uf2",
+      "md5": "66f38143d14a7a4f3f52de1e1a7be932",
+      "bytes": 1498112
+    },
+    {
+      "name": "firmware-rak_wismesh_repeater_mini-2.8.3.c654cd3-ota.zip",
+      "md5": "a4658c056239f810d34f18266eb8ab5b",
+      "bytes": 749915
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97064,
+  "flash_bytes": 748872,
+  "hwModel": 9,
+  "hwModelSlug": "RAK4631",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Repeater Mini V2",
+  "supportLevel": 1,
+  "images": [
+    "rak4631.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

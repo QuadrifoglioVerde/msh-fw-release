@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "seeed_solar_node",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-seeed_solar_node-2.8.3.c654cd3.elf",
+      "md5": "fce61a8a70ff1f60df26276fb9dd3c44",
+      "bytes": 1204784
+    },
+    {
+      "name": "firmware-seeed_solar_node-2.8.3.c654cd3.hex",
+      "md5": "72c1818a36f7f2128c8cb10aff7f36b3",
+      "bytes": 2083947
+    },
+    {
+      "name": "firmware-seeed_solar_node-2.8.3.c654cd3.uf2",
+      "md5": "83cc119d060d6c1af6bb59305e80abb3",
+      "bytes": 1482240
+    },
+    {
+      "name": "firmware-seeed_solar_node-2.8.3.c654cd3-ota.zip",
+      "md5": "c6492e36a487f08bc7990eba9942cf5f",
+      "bytes": 741861
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97008,
+  "flash_bytes": 740872,
+  "hwModel": 95,
+  "hwModelSlug": "SEEED_SOLAR_NODE",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Seeed SenseCAP Solar Node",
+  "supportLevel": 1,
+  "images": [
+    "seeed_solar.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true
+}

@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "heltec-rc52",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-rc52-2.8.3.c654cd3.elf",
+      "md5": "4baef4623fc6ec5153f46c6109c162d2",
+      "bytes": 1245248
+    },
+    {
+      "name": "firmware-heltec-rc52-2.8.3.c654cd3.hex",
+      "md5": "81f882657b0164d8f6721e1dc9e063ba",
+      "bytes": 2168233
+    },
+    {
+      "name": "firmware-heltec-rc52-2.8.3.c654cd3.uf2",
+      "md5": "35497bdd3966233409626d94fb2321b5",
+      "bytes": 1542144
+    },
+    {
+      "name": "firmware-heltec-rc52-2.8.3.c654cd3-ota.zip",
+      "md5": "57f3eb8f693136924deeae1963e61816",
+      "bytes": 771791
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97248,
+  "flash_bytes": 770832,
+  "hwModel": 142,
+  "hwModelSlug": "HELTEC_RC52",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Heltec RC52",
+  "supportLevel": 1,
+  "images": [
+    "heltec-rc52.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}

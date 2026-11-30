@@ -1,0 +1,37 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "rak4631_eink",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak4631_eink-2.8.3.c654cd3.elf",
+      "md5": "adaa6d18e48f6d8f07a2b5844f3d10cf",
+      "bytes": 1223960
+    },
+    {
+      "name": "firmware-rak4631_eink-2.8.3.c654cd3.hex",
+      "md5": "21424a1dff7221dc3a122c851fd9ba01",
+      "bytes": 2124656
+    },
+    {
+      "name": "firmware-rak4631_eink-2.8.3.c654cd3.uf2",
+      "md5": "5d43dcd7b50cb4dd2e24a58c325fc77e",
+      "bytes": 1510912
+    },
+    {
+      "name": "firmware-rak4631_eink-2.8.3.c654cd3-ota.zip",
+      "md5": "d2a5956b9433800883025418e6ae77ca",
+      "bytes": 756309
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97032,
+  "flash_bytes": 755344,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "rak4631_eink",
+  "activelySupported": false
+}

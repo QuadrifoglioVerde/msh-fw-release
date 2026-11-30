@@ -1,0 +1,46 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "thinknode_m6",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-thinknode_m6-2.8.3.c654cd3.elf",
+      "md5": "5dc3a253fb90213e3d85e3af5e39f410",
+      "bytes": 1209688
+    },
+    {
+      "name": "firmware-thinknode_m6-2.8.3.c654cd3.hex",
+      "md5": "569d7798483b5fa9ac5ea2a6924ee0b2",
+      "bytes": 2095660
+    },
+    {
+      "name": "firmware-thinknode_m6-2.8.3.c654cd3.uf2",
+      "md5": "11a82e2460be963dfdbdbf572b07d164",
+      "bytes": 1490432
+    },
+    {
+      "name": "firmware-thinknode_m6-2.8.3.c654cd3-ota.zip",
+      "md5": "bc262cadf57297e81e5680c0e42ffba1",
+      "bytes": 745997
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97056,
+  "flash_bytes": 745032,
+  "hwModel": 120,
+  "hwModelSlug": "THINKNODE_M6",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "ThinkNode M6",
+  "supportLevel": 1,
+  "images": [
+    "thinknode_m6.svg"
+  ],
+  "tags": [
+    "Elecrow"
+  ],
+  "requiresDfu": true
+}

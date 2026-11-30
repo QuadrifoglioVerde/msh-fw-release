@@ -1,0 +1,92 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "hydra",
+  "mcu": "esp32",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-hydra-2.8.3.c654cd3.elf",
+      "md5": "509287f08e1913fcf7bb08dd3478b0f3",
+      "bytes": 40948520
+    },
+    {
+      "name": "firmware-hydra-2.8.3.c654cd3.bin",
+      "md5": "bcf2380cf94f519f5124a41304036000",
+      "bytes": 2059200,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-hydra-2.8.3.c654cd3.factory.bin",
+      "md5": "cacbd289ee05ae5ee81de8b9db627f76",
+      "bytes": 2124736
+    },
+    {
+      "name": "littlefs-hydra-2.8.3.c654cd3.bin",
+      "md5": "8765c27ce7b5c2433d3c635e0538df40",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32-ota.bin",
+      "md5": "d7376153b9d0034ac5cf534bc0e17fc0",
+      "bytes": 642096,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 109292,
+  "flash_bytes": 2083878,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 39,
+  "hwModelSlug": "HYDRA",
+  "architecture": "esp32",
+  "activelySupported": true,
+  "displayName": "Hydra",
+  "supportLevel": 3,
+  "tags": [
+    "DIY"
+  ]
+}

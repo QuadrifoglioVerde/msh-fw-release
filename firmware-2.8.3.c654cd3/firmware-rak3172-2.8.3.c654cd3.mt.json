@@ -1,0 +1,32 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "rak3172",
+  "mcu": "stm32wle5ccu",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak3172-2.8.3.c654cd3.elf",
+      "md5": "0874f29a1a2294376e4867eb68aa8066",
+      "bytes": 8826856
+    },
+    {
+      "name": "firmware-rak3172-2.8.3.c654cd3.bin",
+      "md5": "5081b0f67c0d3f286e606df45e96c0e6",
+      "bytes": 221572,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-rak3172-2.8.3.c654cd3.hex",
+      "md5": "54e54957af2fa77e6076ec4bb10ddddf",
+      "bytes": 623285
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 25288,
+  "flash_bytes": 221560,
+  "architecture": "stm32",
+  "displayName": "rak3172",
+  "activelySupported": false
+}

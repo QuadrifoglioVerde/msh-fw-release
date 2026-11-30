@@ -1,0 +1,47 @@
+{
+  "version": "2.8.3.c654cd3",
+  "build_epoch": 1795996800,
+  "platformioTarget": "rak4631",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak4631-2.8.3.c654cd3.elf",
+      "md5": "cf7deb368927ee9ee027105fd52e8503",
+      "bytes": 1216336
+    },
+    {
+      "name": "firmware-rak4631-2.8.3.c654cd3.hex",
+      "md5": "1a3b8f1a30d1e7ae8c8e6afaa5532345",
+      "bytes": 2105875
+    },
+    {
+      "name": "firmware-rak4631-2.8.3.c654cd3.uf2",
+      "md5": "fc38f3d0bc321856580e136cf9571ab1",
+      "bytes": 1497600
+    },
+    {
+      "name": "firmware-rak4631-2.8.3.c654cd3-ota.zip",
+      "md5": "dd1f76a11ddeecb9699cad98b0e71193",
+      "bytes": 749599
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97040,
+  "flash_bytes": 748664,
+  "hwModel": 9,
+  "hwModelSlug": "RAK4631",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisBlock 4631",
+  "supportLevel": 1,
+  "images": [
+    "rak4631.svg",
+    "rak4631_case.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}
