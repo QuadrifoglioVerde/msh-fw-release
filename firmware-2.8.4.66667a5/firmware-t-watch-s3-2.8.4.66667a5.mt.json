@@ -1,0 +1,104 @@
+{
+  "version": "2.8.4.66667a5",
+  "build_epoch": 1798156800,
+  "platformioTarget": "t-watch-s3",
+  "mcu": "esp32s3",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-t-watch-s3-2.8.4.66667a5.elf",
+      "md5": "b32bd600e724f0ca5f0e3d534e1bee50",
+      "bytes": 55674464
+    },
+    {
+      "name": "firmware-t-watch-s3-2.8.4.66667a5.bin",
+      "md5": "8a4c82165c6b5d723312f6c494f6f1ab",
+      "bytes": 2512960,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-t-watch-s3-2.8.4.66667a5.factory.bin",
+      "md5": "af1592f63e55c1166b3e208ceae67900",
+      "bytes": 2578496
+    },
+    {
+      "name": "littlefs-t-watch-s3-2.8.4.66667a5.bin",
+      "md5": "6e4dc47647a214fb783145ddace10c78",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 101560,
+  "flash_bytes": 2537775,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 51,
+  "hwModelSlug": "T_WATCH_S3",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "LILYGO T-Watch S3",
+  "supportLevel": 1,
+  "images": [
+    "t-watch-s3.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "partitionScheme": "8MB"
+}

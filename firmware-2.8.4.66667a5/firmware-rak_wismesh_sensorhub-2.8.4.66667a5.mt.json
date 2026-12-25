@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.66667a5",
+  "build_epoch": 1798156800,
+  "platformioTarget": "rak_wismesh_sensorhub",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak_wismesh_sensorhub-2.8.4.66667a5.elf",
+      "md5": "3d8d973fe4659bbf575ec53515f7a665",
+      "bytes": 1234368
+    },
+    {
+      "name": "firmware-rak_wismesh_sensorhub-2.8.4.66667a5.hex",
+      "md5": "23fff1699c119d43489fb69d477075d2",
+      "bytes": 2141666
+    },
+    {
+      "name": "firmware-rak_wismesh_sensorhub-2.8.4.66667a5.uf2",
+      "md5": "a10d4aafbc8e1a44851400e8e2078f40",
+      "bytes": 1523200
+    },
+    {
+      "name": "firmware-rak_wismesh_sensorhub-2.8.4.66667a5-ota.zip",
+      "md5": "227c7c9973c8d899e53addd2e40a6aca",
+      "bytes": 762411
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 98672,
+  "flash_bytes": 761392,
+  "hwModel": 22,
+  "hwModelSlug": "WISMESH_HUB",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Repeater (SensorHub uplink)",
+  "supportLevel": 1,
+  "images": [
+    "rak2560.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}
