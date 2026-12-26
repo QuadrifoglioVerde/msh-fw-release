@@ -9,10 +9,6 @@ Od verze 2.8.1 - Příkazy pro FAV Modul (pouze přes DM a uzel musí být ROUTE
 - FAV DEL !hexiduzlu (odebere uzel)
   Pro ADD/DEL je nutné mít klíč v adminu, FAV může vyžádat kdokoli
 
-Postup instalace u ESP32:
-- pokud na zařízení už Meshtastic je tak přes https://flasher.meshtastic.org/ nahrát podle HW verzi BEZ factory.bin
-- Pokud není, tak nahrát originál přes tentýž web a pak postup výše.
-
 Provedené úpravy:
 - od 2.7.22 je telemetry min. na 1h u ROUTER(_LATE) (původně je 12h)
 - od 2.7.19.9453f8d je NEIGHBORINFO zahrnuto v CORE PORTNUMS
