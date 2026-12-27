@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "thinknode_m3",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-thinknode_m3-2.8.4.3db057c.elf",
+      "md5": "347fa2aadc517af780e5e651360632cc",
+      "bytes": 1204300
+    },
+    {
+      "name": "firmware-thinknode_m3-2.8.4.3db057c.hex",
+      "md5": "865a0ac33b2357cc29d701644bea950d",
+      "bytes": 2087007
+    },
+    {
+      "name": "firmware-thinknode_m3-2.8.4.3db057c.uf2",
+      "md5": "cb38450a04a4bb5b87f959bad8c1f647",
+      "bytes": 1484288
+    },
+    {
+      "name": "firmware-thinknode_m3-2.8.4.3db057c-ota.zip",
+      "md5": "9bddff8627d331d17e7d5ee09c1daeef",
+      "bytes": 742925
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88160,
+  "flash_bytes": 741960,
+  "hwModel": 115,
+  "hwModelSlug": "THINKNODE_M3",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Elecrow ThinkNode M3",
+  "supportLevel": 1,
+  "images": [
+    "thinknode_m3.svg"
+  ],
+  "tags": [
+    "Elecrow"
+  ],
+  "requiresDfu": true
+}

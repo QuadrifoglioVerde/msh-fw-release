@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "rak_wismesh_pocket",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak_wismesh_pocket-2.8.4.3db057c.elf",
+      "md5": "271e73b9b7cebcd7e9fb04477c82ad52",
+      "bytes": 1223356
+    },
+    {
+      "name": "firmware-rak_wismesh_pocket-2.8.4.3db057c.hex",
+      "md5": "67b8991f11bbe81b164f2c8bd7b39113",
+      "bytes": 2120786
+    },
+    {
+      "name": "firmware-rak_wismesh_pocket-2.8.4.3db057c.uf2",
+      "md5": "3b812a84c4280b0650d4486ffd3d10dc",
+      "bytes": 1508352
+    },
+    {
+      "name": "firmware-rak_wismesh_pocket-2.8.4.3db057c-ota.zip",
+      "md5": "7d5c721ad161233b71311ef6340013fe",
+      "bytes": 754968
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97184,
+  "flash_bytes": 753968,
+  "hwModel": 9,
+  "hwModelSlug": "RAK4631",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Pocket V3",
+  "supportLevel": 1,
+  "images": [
+    "rak_wismesh_pocket.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

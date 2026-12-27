@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "t-echo-lite",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-t-echo-lite-2.8.4.3db057c.elf",
+      "md5": "d366549705ad8ccc9cbe30f85b80dbae",
+      "bytes": 1223272
+    },
+    {
+      "name": "firmware-t-echo-lite-2.8.4.3db057c.hex",
+      "md5": "ed9f82a675971165732f3ea4f75fcb75",
+      "bytes": 2120471
+    },
+    {
+      "name": "firmware-t-echo-lite-2.8.4.3db057c.uf2",
+      "md5": "33dc391546f77a7dd41345c51f2bbd3f",
+      "bytes": 1507840
+    },
+    {
+      "name": "firmware-t-echo-lite-2.8.4.3db057c-ota.zip",
+      "md5": "deb65d6fbb76268103fc55a79c785f64",
+      "bytes": 754815
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88288,
+  "flash_bytes": 753856,
+  "hwModel": 109,
+  "hwModelSlug": "T_ECHO_LITE",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "LILYGO T-Echo Lite",
+  "supportLevel": 1,
+  "images": [
+    "techo_lite.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "requiresDfu": true
+}

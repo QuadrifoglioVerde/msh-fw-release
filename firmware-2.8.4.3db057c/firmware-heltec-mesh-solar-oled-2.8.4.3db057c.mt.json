@@ -1,0 +1,37 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "heltec-mesh-solar-oled",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-solar-oled-2.8.4.3db057c.elf",
+      "md5": "4e1277e390f946339ec9abfa65a68602",
+      "bytes": 1225756
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-oled-2.8.4.3db057c.hex",
+      "md5": "eb0d28c28077dd1513f9f855cd195b88",
+      "bytes": 2118430
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-oled-2.8.4.3db057c.uf2",
+      "md5": "d8c7eadfad691de3b222b6a7c91e4a24",
+      "bytes": 1506304
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-oled-2.8.4.3db057c-ota.zip",
+      "md5": "89f0b1477615e6195a3931e81e971afc",
+      "bytes": 754153
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105672,
+  "flash_bytes": 753128,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "heltec-mesh-solar-oled",
+  "activelySupported": false
+}

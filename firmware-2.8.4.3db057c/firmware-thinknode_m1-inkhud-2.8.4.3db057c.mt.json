@@ -1,0 +1,37 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "thinknode_m1-inkhud",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.4.3db057c.elf",
+      "md5": "12113a3f42b0794219f4237d3fbe56e9",
+      "bytes": 1171944
+    },
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.4.3db057c.hex",
+      "md5": "6f544e65fc8e891bd380b150f7ad3d6b",
+      "bytes": 2035106
+    },
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.4.3db057c.uf2",
+      "md5": "9399fd5740d46ffee821dae22f2eeef0",
+      "bytes": 1447424
+    },
+    {
+      "name": "firmware-thinknode_m1-inkhud-2.8.4.3db057c-ota.zip",
+      "md5": "ff5c7d0c7c15e8fbcf0064ada7b6ff03",
+      "bytes": 724511
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 77376,
+  "flash_bytes": 723504,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "thinknode_m1-inkhud",
+  "activelySupported": false
+}

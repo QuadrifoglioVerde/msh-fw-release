@@ -1,0 +1,37 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "heltec-mesh-solar-tft",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-solar-tft-2.8.4.3db057c.elf",
+      "md5": "425e5ec3fac4add628d576a7de633bc6",
+      "bytes": 1237312
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-tft-2.8.4.3db057c.hex",
+      "md5": "f3bd68456dc4879ac950be14ff997906",
+      "bytes": 2140631
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-tft-2.8.4.3db057c.uf2",
+      "md5": "236cd1e3985941283b476f2c37c4ae0f",
+      "bytes": 1522176
+    },
+    {
+      "name": "firmware-heltec-mesh-solar-tft-2.8.4.3db057c-ota.zip",
+      "md5": "60be71ec64b04d9b1e72f7c88d83623f",
+      "bytes": 762043
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105816,
+  "flash_bytes": 761024,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "heltec-mesh-solar-tft",
+  "activelySupported": false
+}

@@ -1,0 +1,105 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "seeed_meshpager_x2",
+  "mcu": "esp32s3",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-seeed_meshpager_x2-2.8.4.3db057c.elf",
+      "md5": "3098f811b35027d5f4fa74bcd3d9d365",
+      "bytes": 63939384
+    },
+    {
+      "name": "firmware-seeed_meshpager_x2-2.8.4.3db057c.bin",
+      "md5": "1ef422f9cecfa927cfe44ba11bee9c90",
+      "bytes": 3939376,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-seeed_meshpager_x2-2.8.4.3db057c.factory.bin",
+      "md5": "df09c4a8bca57183c31236f6554921b2",
+      "bytes": 4004912
+    },
+    {
+      "name": "littlefs-seeed_meshpager_x2-2.8.4.3db057c.bin",
+      "md5": "a7b66c4f14f9e865c6151d20a697bf49",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "497d3108c038f8a6b5f4e234a1156c8a",
+      "bytes": 636544,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": true,
+  "has_inkhud": false,
+  "ram_bytes": 137344,
+  "flash_bytes": 3964187,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 146,
+  "hwModelSlug": "MESHPAGER_X2",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Seeed MeshPager X2",
+  "supportLevel": 1,
+  "images": [
+    "meshpager_x2.svg"
+  ],
+  "tags": [
+    "Seeed"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}

@@ -1,0 +1,43 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "heltec-mesh-pocket-v2",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.3db057c.elf",
+      "md5": "efa574250eb5eb33a4b5f42e576d6353",
+      "bytes": 1264056
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.3db057c.hex",
+      "md5": "b2ab3649922be8b50a847dd0be085b3e",
+      "bytes": 2199148
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.3db057c.uf2",
+      "md5": "c527e5e8174451dabd1db26647f7f4ba",
+      "bytes": 1563648
+    },
+    {
+      "name": "firmware-heltec-mesh-pocket-v2-2.8.4.3db057c-ota.zip",
+      "md5": "2edbc27639223450c755877510ca0a1d",
+      "bytes": 782843
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 98120,
+  "flash_bytes": 781824,
+  "hwModel": 152,
+  "hwModelSlug": "HELTEC_MESH_POCKET_V2",
+  "architecture": "nrf52840",
+  "activelySupported": false,
+  "displayName": "Heltec Mesh Pocket V2",
+  "supportLevel": 3,
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}

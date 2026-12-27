@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "rak_wismesh_repeater_mini_hp",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak_wismesh_repeater_mini_hp-2.8.4.3db057c.elf",
+      "md5": "6725c707615cc049797c6567e26be29c",
+      "bytes": 1155976
+    },
+    {
+      "name": "firmware-rak_wismesh_repeater_mini_hp-2.8.4.3db057c.hex",
+      "md5": "3ebae945f4d301c1753a3c5c58e315a0",
+      "bytes": 1984195
+    },
+    {
+      "name": "firmware-rak_wismesh_repeater_mini_hp-2.8.4.3db057c.uf2",
+      "md5": "251b6063907eaf20dfd1fdcdf5b50a75",
+      "bytes": 1411072
+    },
+    {
+      "name": "firmware-rak_wismesh_repeater_mini_hp-2.8.4.3db057c-ota.zip",
+      "md5": "8a06fdb126a29aa14336c55d8e19cd18",
+      "bytes": 706461
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 96192,
+  "flash_bytes": 705400,
+  "hwModel": 117,
+  "hwModelSlug": "RAK3401",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Repeater Mini V2 HP",
+  "supportLevel": 1,
+  "images": [
+    "rak3401.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

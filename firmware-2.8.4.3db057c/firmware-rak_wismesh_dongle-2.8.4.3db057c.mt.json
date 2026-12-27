@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.3db057c",
+  "build_epoch": 1798329600,
+  "platformioTarget": "rak_wismesh_dongle",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak_wismesh_dongle-2.8.4.3db057c.elf",
+      "md5": "07c301b71696b7cd11c10cc88035c444",
+      "bytes": 903000
+    },
+    {
+      "name": "firmware-rak_wismesh_dongle-2.8.4.3db057c.hex",
+      "md5": "f6c48c10732e1f0d4ec9fc93b30361d5",
+      "bytes": 1535706
+    },
+    {
+      "name": "firmware-rak_wismesh_dongle-2.8.4.3db057c.uf2",
+      "md5": "38311fadec3c19171edd647b9a3df6f2",
+      "bytes": 1092096
+    },
+    {
+      "name": "firmware-rak_wismesh_dongle-2.8.4.3db057c-ota.zip",
+      "md5": "4586999d47a770b6b9d344956ebefe33",
+      "bytes": 546961
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 86304,
+  "flash_bytes": 545960,
+  "hwModel": 9,
+  "hwModelSlug": "RAK4631",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK WisMesh Dongle",
+  "supportLevel": 1,
+  "images": [
+    "rak4631.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}
