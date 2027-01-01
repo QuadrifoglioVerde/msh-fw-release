@@ -1,0 +1,43 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "canaryone",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-canaryone-2.8.4.248ea59.elf",
+      "md5": "b90c2a9e0211b7d5a480ff3a8844a80a",
+      "bytes": 1209956
+    },
+    {
+      "name": "firmware-canaryone-2.8.4.248ea59.hex",
+      "md5": "1e786bf99918e31ee8d8c37201df8900",
+      "bytes": 2096065
+    },
+    {
+      "name": "firmware-canaryone-2.8.4.248ea59.uf2",
+      "md5": "970f22331327ddd69a3a8896b1f89070",
+      "bytes": 1490432
+    },
+    {
+      "name": "firmware-canaryone-2.8.4.248ea59-ota.zip",
+      "md5": "3e59a2dddab17995378800a692214ecc",
+      "bytes": 746123
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 88288,
+  "flash_bytes": 745176,
+  "hwModel": 29,
+  "hwModelSlug": "CANARYONE",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Canary One",
+  "supportLevel": 3,
+  "tags": [
+    "Canary"
+  ],
+  "requiresDfu": true
+}

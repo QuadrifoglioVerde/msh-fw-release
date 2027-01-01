@@ -1,0 +1,86 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "thinknode_m5-inkhud",
+  "mcu": "esp32s3",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-thinknode_m5-inkhud-2.8.4.248ea59.elf",
+      "md5": "5489c804f40d501ac237510bcfd5a841",
+      "bytes": 54270076
+    },
+    {
+      "name": "firmware-thinknode_m5-inkhud-2.8.4.248ea59.bin",
+      "md5": "1e3517b1a435effd75e69017c377f2ea",
+      "bytes": 2302480,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-thinknode_m5-inkhud-2.8.4.248ea59.factory.bin",
+      "md5": "b2625c71646bd9c4697d7b18af0f6f8e",
+      "bytes": 2368016
+    },
+    {
+      "name": "littlefs-thinknode_m5-inkhud-2.8.4.248ea59.bin",
+      "md5": "54b8da91587f56de17c093e9f48574d3",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 116888,
+  "flash_bytes": 2327299,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "architecture": "esp32-s3",
+  "displayName": "thinknode_m5-inkhud",
+  "activelySupported": false
+}

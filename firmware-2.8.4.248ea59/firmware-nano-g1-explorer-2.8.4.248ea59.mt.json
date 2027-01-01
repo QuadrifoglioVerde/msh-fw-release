@@ -1,0 +1,92 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "nano-g1-explorer",
+  "mcu": "esp32",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-nano-g1-explorer-2.8.4.248ea59.elf",
+      "md5": "9f751a67ac8fb17ce5fe912805de300c",
+      "bytes": 41518800
+    },
+    {
+      "name": "firmware-nano-g1-explorer-2.8.4.248ea59.bin",
+      "md5": "e3c68893398a1d6f74f54c354d464300",
+      "bytes": 2088176,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-nano-g1-explorer-2.8.4.248ea59.factory.bin",
+      "md5": "12839b493fc3dd1e6ed07e74a160bb46",
+      "bytes": 2153712
+    },
+    {
+      "name": "littlefs-nano-g1-explorer-2.8.4.248ea59.bin",
+      "md5": "3db464830202a8808a992d439dc1b10c",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32-ota.bin",
+      "md5": "819bdafb17b494df74547ae99c01fb63",
+      "bytes": 642048,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 109884,
+  "flash_bytes": 2112846,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 17,
+  "hwModelSlug": "NANO_G1_EXPLORER",
+  "architecture": "esp32",
+  "activelySupported": true,
+  "displayName": "Nano G1 Explorer",
+  "supportLevel": 3,
+  "tags": [
+    "B&Q"
+  ]
+}

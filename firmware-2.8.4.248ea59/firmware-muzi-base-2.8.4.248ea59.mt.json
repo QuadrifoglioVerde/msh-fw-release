@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "muzi-base",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-muzi-base-2.8.4.248ea59.elf",
+      "md5": "4105b6120af79e2632e6481735244d7b",
+      "bytes": 1244264
+    },
+    {
+      "name": "firmware-muzi-base-2.8.4.248ea59.hex",
+      "md5": "7332b1d2c14c64c06aa29b446b6cffa2",
+      "bytes": 2159323
+    },
+    {
+      "name": "firmware-muzi-base-2.8.4.248ea59.uf2",
+      "md5": "643cc6513a4e555d3128f3a5dda842ad",
+      "bytes": 1535488
+    },
+    {
+      "name": "firmware-muzi-base-2.8.4.248ea59-ota.zip",
+      "md5": "14c3674a1c87b86e690dcd28eb4c2a77",
+      "bytes": 768611
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 96568,
+  "flash_bytes": 767664,
+  "hwModel": 93,
+  "hwModelSlug": "MUZI_BASE",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "muzi BASE",
+  "supportLevel": 1,
+  "images": [
+    "muzi_base.svg"
+  ],
+  "tags": [
+    "muzi"
+  ],
+  "requiresDfu": true
+}

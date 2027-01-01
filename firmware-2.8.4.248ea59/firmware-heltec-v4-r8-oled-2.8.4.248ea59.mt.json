@@ -1,0 +1,105 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798761600,
+  "platformioTarget": "heltec-v4-r8-oled",
+  "mcu": "esp32s3",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-v4-r8-oled-2.8.4.248ea59.elf",
+      "md5": "69e95d42163ac6822fe92e4cc902b2de",
+      "bytes": 49350868
+    },
+    {
+      "name": "firmware-heltec-v4-r8-oled-2.8.4.248ea59.bin",
+      "md5": "99a3fa9b841911c4fc74a37e087f70b3",
+      "bytes": 2347424,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-heltec-v4-r8-oled-2.8.4.248ea59.factory.bin",
+      "md5": "2b8890c1e867fb96b0bf2b7ea076e09d",
+      "bytes": 2412960
+    },
+    {
+      "name": "littlefs-heltec-v4-r8-oled-2.8.4.248ea59.bin",
+      "md5": "39ead9ff4f67cf4ed516beb346eb19ee",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 100556,
+  "flash_bytes": 2372243,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 132,
+  "hwModelSlug": "HELTEC_V4_R8",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "Heltec V4 R8",
+  "supportLevel": 1,
+  "images": [
+    "heltec_v4_r8.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true,
+  "partitionScheme": "16MB"
+}

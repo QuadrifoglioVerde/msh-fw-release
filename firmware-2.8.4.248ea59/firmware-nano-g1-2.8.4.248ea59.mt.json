@@ -1,0 +1,92 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "nano-g1",
+  "mcu": "esp32",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-nano-g1-2.8.4.248ea59.elf",
+      "md5": "ccbd81d2dfbee8e6511045deea54f835",
+      "bytes": 41425080
+    },
+    {
+      "name": "firmware-nano-g1-2.8.4.248ea59.bin",
+      "md5": "db23004abef6b9b978626faeb250d2a8",
+      "bytes": 2081536,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-nano-g1-2.8.4.248ea59.factory.bin",
+      "md5": "f58f7c9cc3c431eb15a92462f9002444",
+      "bytes": 2147072
+    },
+    {
+      "name": "littlefs-nano-g1-2.8.4.248ea59.bin",
+      "md5": "376895d1b67c401e0f96d07242fdac6b",
+      "bytes": 1048576,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32-ota.bin",
+      "md5": "819bdafb17b494df74547ae99c01fb63",
+      "bytes": 642048,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 109860,
+  "flash_bytes": 2106214,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x009000",
+      "size": "0x005000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0x00e000",
+      "size": "0x002000",
+      "flags": ""
+    },
+    {
+      "name": "app",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x010000",
+      "size": "0x250000",
+      "flags": ""
+    },
+    {
+      "name": "flashApp",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x260000",
+      "size": "0x0A0000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0x300000",
+      "size": "0x100000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 14,
+  "hwModelSlug": "NANO_G1",
+  "architecture": "esp32",
+  "activelySupported": true,
+  "displayName": "Nano G1",
+  "supportLevel": 3,
+  "tags": [
+    "B&Q"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "rak3401-1watt",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-rak3401-1watt-2.8.4.248ea59.elf",
+      "md5": "9af775a54a082dedf74cfcae784fd9c5",
+      "bytes": 1217244
+    },
+    {
+      "name": "firmware-rak3401-1watt-2.8.4.248ea59.hex",
+      "md5": "d11b12fb7917c4d7fc6d11241aaad20f",
+      "bytes": 2114666
+    },
+    {
+      "name": "firmware-rak3401-1watt-2.8.4.248ea59.uf2",
+      "md5": "d49e6c681ee7142a4f5c7f29f614c57f",
+      "bytes": 1503744
+    },
+    {
+      "name": "firmware-rak3401-1watt-2.8.4.248ea59-ota.zip",
+      "md5": "16038843aec2444590f1e90234c7d108",
+      "bytes": 752763
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97152,
+  "flash_bytes": 751792,
+  "hwModel": 117,
+  "hwModelSlug": "RAK3401",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "RAK3401 1W",
+  "supportLevel": 1,
+  "images": [
+    "rak3401.svg"
+  ],
+  "tags": [
+    "RAK"
+  ],
+  "requiresDfu": true
+}

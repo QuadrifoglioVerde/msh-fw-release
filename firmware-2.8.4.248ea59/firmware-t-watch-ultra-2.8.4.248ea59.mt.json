@@ -1,0 +1,105 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "t-watch-ultra",
+  "mcu": "esp32s3",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-t-watch-ultra-2.8.4.248ea59.elf",
+      "md5": "b5f21b61220499c56aeeaa824d914d06",
+      "bytes": 55984076
+    },
+    {
+      "name": "firmware-t-watch-ultra-2.8.4.248ea59.bin",
+      "md5": "6f35ea505683a63e4e7c181801928411",
+      "bytes": 2663440,
+      "part_name": "app0"
+    },
+    {
+      "name": "firmware-t-watch-ultra-2.8.4.248ea59.factory.bin",
+      "md5": "a82230dd423594dad6a2ddc7a6684561",
+      "bytes": 2728976
+    },
+    {
+      "name": "littlefs-t-watch-ultra-2.8.4.248ea59.bin",
+      "md5": "597b2cabb38fe9caf59ce0dd23196f98",
+      "bytes": 3538944,
+      "part_name": "spiffs"
+    },
+    {
+      "name": "mt-esp32s3-ota.bin",
+      "md5": "6c199f4d65a9ddb8583232b6b41dc8b4",
+      "bytes": 636496,
+      "part_name": "app1"
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 100840,
+  "flash_bytes": 2688263,
+  "part": [
+    {
+      "name": "nvs",
+      "type": "data",
+      "subtype": "nvs",
+      "offset": "0x9000",
+      "size": "0x5000",
+      "flags": ""
+    },
+    {
+      "name": "otadata",
+      "type": "data",
+      "subtype": "ota",
+      "offset": "0xe000",
+      "size": "0x2000",
+      "flags": ""
+    },
+    {
+      "name": "app0",
+      "type": "app",
+      "subtype": "ota_0",
+      "offset": "0x10000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "app1",
+      "type": "app",
+      "subtype": "ota_1",
+      "offset": "0x650000",
+      "size": "0x640000",
+      "flags": ""
+    },
+    {
+      "name": "spiffs",
+      "type": "data",
+      "subtype": "spiffs",
+      "offset": "0xc90000",
+      "size": "0x360000",
+      "flags": ""
+    },
+    {
+      "name": "coredump",
+      "type": "data",
+      "subtype": "coredump",
+      "offset": "0xFF0000",
+      "size": "0x10000",
+      "flags": ""
+    }
+  ],
+  "hwModel": 114,
+  "hwModelSlug": "T_WATCH_ULTRA",
+  "architecture": "esp32-s3",
+  "activelySupported": true,
+  "displayName": "T-Watch Ultra",
+  "supportLevel": 1,
+  "images": [
+    "t-watch-ultra.svg"
+  ],
+  "tags": [
+    "LilyGo"
+  ],
+  "requiresDfu": false,
+  "partitionScheme": "16MB"
+}

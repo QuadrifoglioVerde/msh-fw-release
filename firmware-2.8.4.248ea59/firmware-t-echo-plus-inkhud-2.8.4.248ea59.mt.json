@@ -1,0 +1,38 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "t-echo-plus-inkhud",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.248ea59.elf",
+      "md5": "fa3268e245fa0ce4ed3387c06385cb62",
+      "bytes": 1173680
+    },
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.248ea59.hex",
+      "md5": "032e9ec713c3ea5978d7aae9fb4d93b5",
+      "bytes": 2036485
+    },
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.248ea59.uf2",
+      "md5": "808462fdb191a9a42b234edf017bd2c5",
+      "bytes": 1448448
+    },
+    {
+      "name": "firmware-t-echo-plus-inkhud-2.8.4.248ea59-ota.zip",
+      "md5": "1dd7e198915580a63b197a416f671aae",
+      "bytes": 724993
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": true,
+  "ram_bytes": 77328,
+  "flash_bytes": 723992,
+  "supportLevel": 1,
+  "architecture": "nrf52840",
+  "requiresDfu": true,
+  "displayName": "t-echo-plus-inkhud",
+  "activelySupported": false
+}

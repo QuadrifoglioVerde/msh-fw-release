@@ -1,0 +1,46 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "nrf52_promicro_diy_tcxo",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.248ea59.elf",
+      "md5": "0dcc8a17d725984a3ce8e11f029ac60e",
+      "bytes": 1286740
+    },
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.248ea59.hex",
+      "md5": "c6ac80645fcda208d54a81da6cda5987",
+      "bytes": 2237369
+    },
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.248ea59.uf2",
+      "md5": "c9c83a15a919d88e8f66131a123e0ccd",
+      "bytes": 1591296
+    },
+    {
+      "name": "firmware-nrf52_promicro_diy_tcxo-2.8.4.248ea59-ota.zip",
+      "md5": "b3c6eb52d61668d7645ee6490f780ec0",
+      "bytes": 796447
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 97216,
+  "flash_bytes": 795416,
+  "hwModel": 63,
+  "hwModelSlug": "NRF52_PROMICRO_DIY",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "NRF52 Pro-micro DIY",
+  "supportLevel": 3,
+  "images": [
+    "promicro.svg"
+  ],
+  "tags": [
+    "DIY"
+  ],
+  "requiresDfu": true
+}

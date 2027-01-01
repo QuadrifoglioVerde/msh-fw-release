@@ -1,0 +1,47 @@
+{
+  "version": "2.8.4.248ea59",
+  "build_epoch": 1798675200,
+  "platformioTarget": "heltec-mesh-node-t114",
+  "mcu": "nrf52840",
+  "repo": "QuadrifoglioVerde/msh-fw",
+  "files": [
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.4.248ea59.elf",
+      "md5": "1d016e0a4f43faf26a0eb1d210d3efa5",
+      "bytes": 1228576
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.4.248ea59.hex",
+      "md5": "cad0408db2430e89754c10c83e7beb2b",
+      "bytes": 2136340
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.4.248ea59.uf2",
+      "md5": "a677390c586822ab366473cb3b37e376",
+      "bytes": 1519104
+    },
+    {
+      "name": "firmware-heltec-mesh-node-t114-2.8.4.248ea59-ota.zip",
+      "md5": "8ff30a9817bdb512dd9bfea7c10a06d3",
+      "bytes": 760515
+    }
+  ],
+  "has_mui": false,
+  "has_inkhud": false,
+  "ram_bytes": 105568,
+  "flash_bytes": 759496,
+  "hwModel": 69,
+  "hwModelSlug": "HELTEC_MESH_NODE_T114",
+  "architecture": "nrf52840",
+  "activelySupported": true,
+  "displayName": "Heltec Mesh Node T114",
+  "supportLevel": 1,
+  "images": [
+    "heltec-mesh-node-t114.svg",
+    "heltec-mesh-node-t114-case.svg"
+  ],
+  "tags": [
+    "Heltec"
+  ],
+  "requiresDfu": true
+}
